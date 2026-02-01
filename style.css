@@ -1,0 +1,156 @@
+:root {
+    --yonsei-blue: #003788;
+    --yonsei-blue-dark: #002660;
+    --white: #ffffff;
+    --light-gray: #f8f9fa;
+    --text-dark: #333333;
+    --text-gray: #666666;
+    --border-color: #e0e0e0;
+    --font-main: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--light-gray);
+    word-break: keep-all;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: var(--white);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: var(--yonsei-blue);
+    color: var(--white);
+    padding: 3rem 1.5rem;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.subtitle {
+    font-size: 1rem;
+    opacity: 0.9;
+    font-weight: 400;
+}
+
+/* Main Content */
+main {
+    padding: 2.5rem 1.5rem;
+}
+
+section {
+    margin-bottom: 3rem;
+}
+
+h2 {
+    color: var(--yonsei-blue);
+    font-size: 1.25rem;
+    font-weight: 700;
+    border-bottom: 2px solid var(--yonsei-blue);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: 0.75rem;
+    color: var(--text-dark);
+}
+
+p {
+    margin-bottom: 1rem;
+    text-align: justify;
+}
+
+ul, ol {
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+}
+
+li {
+    margin-bottom: 0.5rem;
+}
+
+/* Highlight Box */
+.highlight-box {
+    background-color: #f0f7ff;
+    border-left: 4px solid var(--yonsei-blue);
+    padding: 1.5rem;
+    border-radius: 4px;
+    margin: 1.5rem 0;
+}
+
+.warning {
+    color: #d32f2f;
+    font-weight: 500;
+}
+
+/* Button */
+.cta-button {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background-color: var(--yonsei-blue);
+    color: var(--white);
+    text-align: center;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 8px;
+    transition: background-color 0.2s;
+}
+
+.cta-button:hover {
+    background-color: var(--yonsei-blue-dark);
+}
+
+/* Footer */
+footer {
+    padding: 2rem 1.5rem;
+    background-color: #eee;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-gray);
+}
+
+.contact-info p {
+    text-align: center;
+    margin-bottom: 0.25rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header {
+        padding: 2rem 1rem;
+    }
+    
+    h1 {
+        font-size: 1.4rem;
+    }
+    
+    main {
+        padding: 1.5rem 1rem;
+    }
+}
